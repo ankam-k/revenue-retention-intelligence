@@ -22,3 +22,7 @@ data/processed/
 # Local environment and outputs
 .env
 audit_output.txt
+reconciliation_output.txt
+revenue_output.txt
+coverage_output.txt
+category_output.txt
