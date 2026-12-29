@@ -251,3 +251,45 @@ The earliest observations have very small denominators, making their growth perc
 Revenue changes should be interpreted alongside order volume and average order value. Revenue growth can result from transaction volume, transaction value, or both.
 
 Future analysis should investigate product mix, customer composition, and possible seasonal demand patterns.
+
+## Customer Inactivity and Churn Risk
+
+### Population
+Customers with at least one delivered order.
+
+### Customer Identity
+customer_unique_id
+
+### Observation Cutoff
+Maximum purchase date across all recorded orders.
+
+### Inactivity Days
+Calendar days between the customer's latest delivered
+purchase and the dataset observation cutoff.
+
+### Customer Classification
+- One-time: exactly one delivered order.
+- Repeat: two or more delivered orders.
+
+### Inactivity Segmentation
+- Active: 0–30 days
+- Cooling: 31–60 days
+- At Risk: 61–90 days
+- Highly Inactive: 91–180 days
+- Long-term Inactive: more than 180 days
+
+### Revenue Definition
+Historical merchandise revenue excluding freight,
+calculated at order level before customer aggregation.
+
+### Interpretation
+The segmentation represents observed inactivity at a
+historical snapshot. It does not establish permanent
+customer churn or predict future revenue.
+
+### Limitations
+- Inactivity thresholds are assumed business rules.
+- Older customers have longer observation opportunities.
+- Recent customer cohorts may be right-censored.
+- No post-dataset customer behavior is available.
+- Historical revenue is not future revenue at risk.

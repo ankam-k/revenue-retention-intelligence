@@ -26,3 +26,7 @@ reconciliation_output.txt
 revenue_output.txt
 coverage_output.txt
 category_output.txt
+customer_output.txt
+cohort_output.txt
+grain_output.txt
+churn_output.txt
