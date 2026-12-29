@@ -171,6 +171,36 @@ as zero retention.
 - Created SQLite indexes for analytical queries.
 - Added automated metric reconciliation checks.
 
+## Automated Testing
+
+The project includes six automated database integration tests
+implemented using Pytest.
+
+| Validation | Status |
+|---|---|
+| Database connectivity | Passed |
+| Delivered order count | Passed |
+| Order ID uniqueness | Passed |
+| Merchandise revenue reconciliation | Passed |
+| Order-item referential integrity | Passed |
+| Review-score validity | Passed |
+
+**Latest local execution:**
+
+- Tests collected: 6
+- Tests passed: 6
+- Tests failed: 0
+- Execution time: 2.48 seconds
+
+### Execute tests
+
+```bash
+python -m pytest -v
+```
+
+These integration tests validate the expected analytical
+invariants against the locally constructed Olist database.
+
 ## Analytical Visualizations
 
 ### Monthly merchandise revenue
