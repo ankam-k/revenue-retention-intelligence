@@ -30,3 +30,4 @@ customer_output.txt
 cohort_output.txt
 grain_output.txt
 churn_output.txt
+anomaly_output.txt
